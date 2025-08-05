@@ -1,0 +1,62 @@
+:root {
+  --bg: #f3f3f3;
+  --bg-area: #fff;
+  --text: #000;
+  --btn-bg: #000;
+  --btn-text: #fff;
+}
+.dark {
+  --bg: #222;
+  --bg-area: #333;
+  --text: #fff;
+  --btn-bg: #fff;
+  --btn-text: #000;
+}
+
+.App {
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+}
+
+.Header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.ChatContainer {
+  flex: 1;
+  overflow: hidden;
+}
+
+.Logo {
+  height: 40px;
+}
+
+.Title {
+  font-size: 1.5rem;
+  flex-grow: 1;
+}
+
+.ModeToggle {
+  font-size: 1.2rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
